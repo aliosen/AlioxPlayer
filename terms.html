@@ -65,93 +65,221 @@
 
     a {
       color: var(--link);
+      overflow-wrap: anywhere;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0 1.25rem;
+      margin-bottom: 20px;
+    }
+
+    nav a {
+      padding: 10px 0;
+      text-underline-offset: 0.22em;
+    }
+
+    main:not(:target) nav [lang="en"],
+    main:target nav [lang="pt-BR"] {
+      color: var(--foreground);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    main:not(:target) article[lang="pt-BR"],
+    main:target article[lang="en"] {
+      display: none;
     }
   </style>
 </head>
-<body>
-  <main>
-    <h1>Terms of Service - Aliox Player</h1>
-    <p class="updated">Last Updated: September 30, 2026</p>
+<body id="en">
+  <main id="pt-br">
+    <nav aria-label="Language / Idioma">
+      <a href="#en" lang="en">English</a>
+      <a href="#pt-br" lang="pt-BR">Português (Brasil)</a>
+    </nav>
+    <article lang="en">
+      <h1>Terms of Service - Aliox Player</h1>
+      <p class="updated">Last Updated: December 16, 2026</p>
 
-    <p>These Terms of Service (&quot;Terms&quot;) govern your use of <strong>Aliox Player</strong> (&quot;the app&quot;, &quot;we&quot;, &quot;our&quot;). By installing, accessing, or using the app, you agree to these Terms. If you do not agree, do not use the app.</p>
+      <p>These Terms of Service (&quot;Terms&quot;) govern your use of <strong>Aliox Player</strong> (&quot;the app&quot;, &quot;we&quot;, &quot;our&quot;). By installing, accessing, or using the app, you agree to these Terms. If you do not agree, do not use the app.</p>
 
-    <h2>1. About Aliox Player</h2>
-    <p>Aliox Player is an Android music player for local, personal cloud, and network music libraries. The app can play audio files stored on your device and, when you choose to connect a provider or server, can access music stored in <strong>Microsoft OneDrive</strong>, WebDAV or FTPS servers, and SMB/Samba network shares.</p>
-    <p>The app is designed for personal playback, library organization, metadata viewing and editing, playlists, lyrics, offline playback, optional Private Top 10 Stats, manual backups, and compatible audio output features.</p>
+      <h2>1. About Aliox Player</h2>
+      <p>Aliox Player is an Android music player for local, personal cloud, and network music libraries. The app can play audio files stored on your device and, when you choose to connect a provider or server, can access music stored in <strong>Microsoft OneDrive</strong>, WebDAV or FTPS servers, and SMB/Samba network shares.</p>
+      <p>The app is designed for personal playback, library organization, metadata viewing and editing, playlists, lyrics, offline playback, optional Private Top 10 Stats, manual backups, and compatible audio output features. It also offers <a href="#artemis-superstar">ARTEMIS and Superstar</a>, two optional features that use music from your library.</p>
 
-    <h2>2. Eligibility and Accounts</h2>
-    <p>You are responsible for ensuring that your use of the app is lawful in your location and that you have the right to access and play the files you use with the app.</p>
-    <p>Some features require you to connect a third-party account or server, such as Microsoft OneDrive, Nextcloud, ownCloud, another WebDAV-compatible service, an FTPS server, or an SMB/Samba share. You are responsible for the accounts, credentials, files, and services you connect to the app.</p>
+      <h2>2. Eligibility and Accounts</h2>
+      <p>You are responsible for ensuring that your use of the app is lawful in your location and that you have the right to access and play the files you use with the app.</p>
+      <p>Some features require you to connect a third-party account or server, such as Microsoft OneDrive, Nextcloud, ownCloud, another WebDAV-compatible service, an FTPS server, or an SMB/Samba share. You are responsible for the accounts, credentials, files, and services you connect to the app.</p>
 
-    <h2>3. License to Use the App</h2>
-    <p>Subject to these Terms, we grant you a limited, non-exclusive, non-transferable, revocable license to install and use the app for personal, lawful music playback and library management.</p>
-    <p>You may not:</p>
-    <ul>
-      <li>copy, modify, distribute, sell, rent, lease, or sublicense the app except where allowed by applicable law or by the license governing the relevant third-party component;</li>
-      <li>reverse engineer, decompile, or attempt to extract source code except where allowed by applicable law or by the license governing the relevant third-party component;</li>
-      <li>use the app to violate copyright, privacy, security, or other rights;</li>
-      <li>misuse cloud provider APIs, authentication tokens, network services, or connected devices;</li>
-      <li>use the app to access files, accounts, servers, or devices without authorization;</li>
-      <li>interfere with the app, connected services, or other users' systems.</li>
-    </ul>
-    <p><strong>Third-party components.</strong> The app includes open-source libraries and other third-party components governed by their respective licenses. Nothing in these Terms limits or revokes the rights granted by those licenses. If these Terms conflict with a third-party license, that license controls for the component it covers.</p>
-    <p>License texts, copyright notices, and attributions are available in <strong>Settings &gt; About &gt; Third-party licenses</strong>. Use <strong>Export sources</strong> on that screen to obtain the bundled source materials for components whose licenses require source distribution. Those materials are provided under their respective licenses; this does not grant a license to the proprietary source code of Aliox Player.</p>
+      <h2>3. License to Use the App</h2>
+      <p>Subject to these Terms, we grant you a limited, non-exclusive, non-transferable, revocable license to install and use the app for lawful personal use, including music playback, library management, Superstar and ARTEMIS.</p>
+      <p>You may not:</p>
+      <ul>
+        <li>copy, modify, distribute, sell, rent, lease, or sublicense the app except where allowed by applicable law or by the license governing the relevant third-party component;</li>
+        <li>reverse engineer, decompile, or attempt to extract source code except where allowed by applicable law or by the license governing the relevant third-party component;</li>
+        <li>use the app to violate copyright, privacy, security, or other rights;</li>
+        <li>misuse cloud provider APIs, authentication tokens, network services, or connected devices;</li>
+        <li>use the app to access files, accounts, servers, or devices without authorization;</li>
+        <li>interfere with the app, connected services, or other users' systems.</li>
+      </ul>
+      <p><strong>Third-party components.</strong> The app includes open-source libraries and other third-party components governed by their respective licenses. Nothing in these Terms limits or revokes the rights granted by those licenses. If these Terms conflict with a third-party license, that license controls for the component it covers.</p>
+      <p>License texts, copyright notices, and attributions are available in <strong>Settings &gt; About &gt; Third-party licenses</strong>. Use <strong>Export sources</strong> on that screen to obtain the bundled source materials for components whose licenses require source distribution. Those materials are provided under their respective licenses; this does not grant a license to the proprietary source code of Aliox Player.</p>
 
-    <h2>4. Your Files and Content</h2>
-    <p>You keep ownership of your music, metadata, playlists, lyrics, artwork, and other files or content that you use with the app.</p>
-    <p>You are responsible for making sure you have the rights, permissions, and licenses needed to store, edit, play, download, stream, or otherwise use that content.</p>
-    <p>Aliox Player does not grant you rights to music, artwork, lyrics, metadata, or other content that belongs to someone else.</p>
+      <h2>4. Your Files and Content</h2>
+      <p>You retain the rights you hold in the files and content you use with the app. Rights in musical works, sound recordings, lyrics, artwork and other content remain with their respective owners.</p>
+      <p>You are responsible for making sure you have the rights, permissions, and licenses needed to store, edit, play, download, stream, or otherwise use that content.</p>
+      <p>Aliox Player does not grant you rights to music, artwork, lyrics, metadata, or other content that belongs to someone else.</p>
 
-    <h2>5. Cloud and Network Services and Microsoft OneDrive</h2>
-    <p>Cloud and network features are optional. If you connect a provider or server, the app uses the permissions you grant to provide features such as authentication, browsing files, reading metadata, streaming music, and downloading selected files for offline playback. Saving supported tag or artwork changes to WebDAV, FTPS, or SMB/Samba uploads the edited media file to that server and requires permission to write and replace the selected file.</p>
-    <p>For Microsoft OneDrive, sign-in is handled through the Microsoft identity platform. The app's OneDrive integration uses read-only access and does not upload tag edits or modify or delete your OneDrive files. Your use of OneDrive, Microsoft Graph, and Microsoft account services is also governed by Microsoft's terms, privacy statement, and account rules.</p>
-    <p>Aliox Player is an independent application and is not sponsored, endorsed, or operated by Microsoft. Microsoft is not a party to these Terms. To the fullest extent permitted by applicable law, all warranties concerning the Microsoft identity platform and Microsoft APIs are disclaimed on Microsoft's behalf, and Microsoft has no liability for Aliox Player or for claims arising from your use of the app's Microsoft integration. Rights and liabilities that cannot lawfully be excluded remain unaffected.</p>
-    <p>For WebDAV, Nextcloud, ownCloud, FTPS, SMB/Samba, or other compatible services, your use is also governed by the terms and policies of those providers or server operators.</p>
-    <p>We are not responsible for third-party cloud services, account availability, provider policy changes, API changes, outages, file loss, sync errors, access restrictions, or charges imposed by those providers.</p>
+      <h3 id="artemis-superstar">4.1. ARTEMIS and Superstar</h3>
+      <p><strong>Your music library.</strong> You choose which files and sources to make available to Aliox Player. Superstar can pick songs and albums, build playlists and create collectible cards from your library. ARTEMIS uses tracks from that library for rhythm stages. Where gameplay is available, the app analyzes the selected recording on your device to generate a sequence of notes timed to the music.</p>
+      <p><strong>Your responsibility.</strong> Aliox Player does not supply a music catalog for these features, distribute your recordings to other players or verify the origin or licensing of your files. Having a copy of a song does not by itself authorize every use. You are responsible for ensuring that you may lawfully use the music and artwork, including for playback, temporary downloads, local audio analysis and stage generation. This applies even when the app picks a track at random. Follow the terms of any service you connect. Your statutory rights and our obligations under applicable law remain unchanged.</p>
+      <p><strong>Stage unlocks.</strong> Unlocking a card or stage gives you access to a game feature only. You still need access to the underlying track to play its stage. An unlock does not transfer ownership of a recording, grant a music license, authorize public performance or redistribution, or affect ordinary playback in the player.</p>
+      <p><strong>Virtual rewards.</strong> Superstar awards points (coins) for eligible listening. Where gameplay is available, ARTEMIS awards tickets and stars based on your scores. You can spend these virtual balances on in-app features such as song picks, stage unlocks and random draws. The app does not sell these items or draws for real money. Balances and cards have no cash value and cannot be sold, transferred to other players or redeemed for money or real-world prizes.</p>
 
-    <h2>6. Offline Downloads, Private Top 10 Stats, Manual Backups, and Local Data</h2>
-    <p>The app may store local library data, cached artwork, metadata, playlists, lyrics, technical sync data, authentication tokens, offline downloads, and Private Top 10 Stats in app storage on your device.</p>
-    <p>Offline downloads are provided for your personal use within the app. You are responsible for respecting copyright, provider terms, and any restrictions that apply to the files you download or play.</p>
-    <p>Private Top 10 Stats is optional. If you enable it, the app counts completed plays locally to show your top 10 songs and albums inside the app. The stats feature does not send these counts to a server. You may choose to include them in a manual backup as described below.</p>
-    <p>Manual backups are optional and user-initiated. You choose which categories to include, such as liked songs, playlists, and Private Top 10 Stats, and you choose where the backup file is saved. Backup files may contain track references, music metadata, playlist names, liked-song state, and private playback counts. Backup files do not include cloud account passwords or authentication tokens.</p>
-    <p>If you choose a backup location backed by a cloud storage provider, that provider may store or synchronize the exported file under its own terms and privacy policy.</p>
-    <p>The app tries to match imported backup tracks by old path, file name, and music metadata. A match is not guaranteed. Missing songs may be skipped during import.</p>
-    <p>You can remove local app data by disconnecting accounts, deleting downloads, resetting Private Top 10 Stats in the app settings, deleting manual backup files from the folder where you saved them, clearing app data in Android settings, or uninstalling the app. Clearing app data or uninstalling the app may remove local playlists, settings, downloaded files, and Private Top 10 Stats stored only on the device.</p>
+      <h2>5. Cloud and Network Services and Microsoft OneDrive</h2>
+      <p>Cloud and network features are optional. If you connect a provider or server, the app uses the permissions you grant to provide features such as authentication, browsing files, reading metadata, streaming music, and downloading selected files for offline playback. Saving supported tag or artwork changes to WebDAV, FTPS, or SMB/Samba uploads the edited media file to that server and requires permission to write and replace the selected file.</p>
+      <p>For Microsoft OneDrive, sign-in is handled through the Microsoft identity platform. The app's OneDrive integration uses read-only access and does not upload tag edits or modify or delete your OneDrive files. Your use of OneDrive, Microsoft Graph, and Microsoft account services is also governed by Microsoft's terms, privacy statement, and account rules.</p>
+      <p>Aliox Player is an independent application and is not sponsored, endorsed, or operated by Microsoft. Microsoft is not a party to these Terms. To the fullest extent permitted by applicable law, all warranties concerning the Microsoft identity platform and Microsoft APIs are disclaimed on Microsoft's behalf, and Microsoft has no liability for Aliox Player or for claims arising from your use of the app's Microsoft integration. Rights and liabilities that cannot lawfully be excluded remain unaffected.</p>
+      <p>For WebDAV, Nextcloud, ownCloud, FTPS, SMB/Samba, or other compatible services, your use is also governed by the terms and policies of those providers or server operators.</p>
+      <p>We are not responsible for third-party cloud services, account availability, provider policy changes, API changes, outages, file loss, sync errors, access restrictions, or charges imposed by those providers.</p>
 
-    <h2>7. Metadata, Lyrics, and Editing Features</h2>
-    <p>The app may let you view, edit, or create metadata, artwork, lyrics, playlists, and related library information. You are responsible for the edits you make and for maintaining backups of important files.</p>
-    <p>Saving supported tag and artwork edits changes the selected local file or replaces the selected file on your connected WebDAV, FTPS, or SMB/Samba server. The app may use temporary working copies and recovery files during the operation. Interrupted operations or unsuccessful cleanup may leave copies that you need to manage at their storage location. Disconnecting a provider or deleting local app data does not undo changes already saved to your original media files.</p>
-    <p>Editing features may not be compatible with every file format, storage provider, device, or Android version. You should keep backup copies of important media files before making changes.</p>
-    <p>Tag writing is available for supported FLAC, WAV, AIFF, and simple MP3 ID3v2.3/v2.4 files. MP4/M4A, Ogg, DSD, and other unsupported writing variants are read-only in the tag editor. Some files within a supported format may still be unsuitable for editing because of their metadata structure.</p>
+      <h2>6. Offline Downloads, Local Data, Game Progress and Backups</h2>
+      <p>The app may store local library data, cached artwork, metadata, playlists, lyrics, technical sync data, authentication tokens, offline downloads, Private Top 10 Stats and game progress on your device.</p>
+      <p>Offline downloads are provided for your personal use within the app. You are responsible for respecting copyright, provider terms, and any restrictions that apply to the files you download or play.</p>
+      <p>Private Top 10 Stats is optional. If you enable it, the app counts completed plays locally to show your top 10 songs and albums inside the app. The stats feature does not send these counts to a server. You may choose to include them in a manual backup as described below.</p>
+      <p>Manual backups are optional. You choose where to save the file and which categories to include, such as liked songs, playlists, Private Top 10 Stats and game progress. Backups may contain track references, music metadata, playlist names, liked-song state and private playback counts. They do not include your audio files, cloud account passwords or authentication tokens.</p>
+      <p><strong>Keeping your progress.</strong> Aliox Player does not automatically sync game progress to an Aliox account. To keep your full collection, include both games in a manual backup. Superstar stores the cards, coin balance and stages unlocked with coins. ARTEMIS stores records, favorites, other stage unlocks and calibration settings. Restoring a game replaces its current progress on that device.</p>
+      <p>If you choose a backup location backed by a cloud storage provider, that provider may store or synchronize the exported file under its own terms and privacy policy.</p>
+      <p>The app tries to match imported backup tracks by old path, file name, and music metadata. A match is not guaranteed. Missing songs may be skipped during import.</p>
+      <p>You can disconnect a provider, delete downloads or reset Private Top 10 Stats separately. Clearing all app data or uninstalling the app can permanently erase local playlists, settings, downloads, listening statistics and game progress. Delete exported backups separately from the location where you saved them.</p>
 
-    <h2>8. Network, Audio, DLNA, and Device Features</h2>
-    <p>Features such as cloud streaming, WebDAV, FTPS, SMB/Samba, DLNA/UPnP playback, device discovery, and remote playback depend on your network, devices, providers, and local configuration. SMB/Samba requires SMB 2 or SMB 3; SMB 1 is not supported.</p>
-    <p>SMB encryption depends on the negotiated protocol and server configuration and is not guaranteed. DLNA/UPnP devices and local network media systems may also use protocols that are not encrypted. Only use these features on networks and devices you trust, or use an appropriate secure connection for remote SMB access.</p>
-    <p>When you select a DLNA/UPnP renderer, the app may transmit the selected audio stream and available playback metadata, including title, artist, album, and artwork, to that renderer over your local network. Cloud credentials are not sent to the renderer.</p>
-    <p>Audio format support depends on the decoders available to the app and on your device, Android version, and output equipment. Some formats require a compatible decoder supplied by the device. Multichannel, high-resolution, USB DAC, and spatial playback capabilities are not guaranteed on every device or output route.</p>
-    <p>The &quot;Immersive source&quot; indicator describes characteristics of the source media. It does not confirm that the current output is spatialized or that the app is certified or endorsed by an audio technology provider.</p>
+      <h2>7. Metadata, Lyrics, and Editing Features</h2>
+      <p>The app may let you view, edit, or create metadata, artwork, lyrics, playlists, and related library information. You are responsible for the edits you make and for maintaining backups of important files.</p>
+      <p>Saving supported tag and artwork edits changes the selected local file or replaces the selected file on your connected WebDAV, FTPS, or SMB/Samba server. The app may use temporary working copies and recovery files during the operation. Interrupted operations or unsuccessful cleanup may leave copies that you need to manage at their storage location. Disconnecting a provider or deleting local app data does not undo changes already saved to your original media files.</p>
+      <p>Editing features may not be compatible with every file format, storage provider, device, or Android version. You should keep backup copies of important media files before making changes.</p>
+      <p>Tag writing is available for supported FLAC, WAV, AIFF, and simple MP3 ID3v2.3/v2.4 files. MP4/M4A, Ogg, DSD, and other unsupported writing variants are read-only in the tag editor. Some files within a supported format may still be unsuitable for editing because of their metadata structure.</p>
 
-    <h2>9. Privacy</h2>
-    <p>Your use of the app is also governed by our Privacy Policy, which explains what information the app accesses, how it is used, and how you can remove local data generated by the app.</p>
-    <p>Privacy Policy: <a href="https://aliox.space/privacy" rel="noopener noreferrer">https://aliox.space/privacy</a></p>
+      <h2>8. Network, Audio, DLNA, and Device Features</h2>
+      <p>Features such as cloud streaming, WebDAV, FTPS, SMB/Samba, DLNA/UPnP playback, device discovery, and remote playback depend on your network, devices, providers, and local configuration. SMB/Samba requires SMB 2 or SMB 3; SMB 1 is not supported.</p>
+      <p>SMB encryption depends on the negotiated protocol and server configuration and is not guaranteed. DLNA/UPnP devices and local network media systems may also use protocols that are not encrypted. Only use these features on networks and devices you trust, or use an appropriate secure connection for remote SMB access.</p>
+      <p>When you select a DLNA/UPnP renderer, the app may transmit the selected audio stream and available playback metadata, including title, artist, album, and artwork, to that renderer over your local network. Cloud credentials are not sent to the renderer.</p>
+      <p>Audio format support depends on the decoders available to the app and on your device, Android version, and output equipment. Some formats require a compatible decoder supplied by the device. Multichannel, high-resolution, USB DAC, and spatial playback capabilities are not guaranteed on every device or output route.</p>
+      <p>The &quot;Immersive Audio&quot; indicator describes characteristics of the source media. It does not confirm that the current output is spatialized or that the app is certified or endorsed by an audio technology provider.</p>
 
-    <h2>10. Updates and Changes</h2>
-    <p>We may update, modify, add, or remove app features at any time. Some features may depend on third-party services and may stop working if those services change their APIs, policies, authentication requirements, or availability.</p>
-    <p>We may update these Terms from time to time. When we do, we will update the &quot;Last Updated&quot; date. Continued use of the app after changes means you accept the updated Terms.</p>
+      <h2>9. Privacy</h2>
+      <p>Your use of the app is also governed by our Privacy Policy, which explains what information the app accesses, how it is used, and how you can remove local data generated by the app.</p>
+      <p>Privacy Policy: <a href="https://aliox.space/privacy" rel="noopener noreferrer">https://aliox.space/privacy</a></p>
 
-    <h2>11. No Warranty</h2>
-    <p>The app is provided &quot;as is&quot; and &quot;as available&quot; without warranties of any kind, whether express, implied, or statutory, to the fullest extent permitted by applicable law.</p>
-    <p>We do not guarantee that the app will be uninterrupted, error-free, compatible with every device or file, or that it will preserve, repair, recover, or correctly edit every media file or metadata field.</p>
+      <h2>10. Updates and Changes</h2>
+      <p>We may update, modify, add, or remove app features at any time. Some features may depend on third-party services and may stop working if those services change their APIs, policies, authentication requirements, or availability.</p>
+      <p>We may update these Terms from time to time. When we do, we will update the &quot;Last Updated&quot; date. Continued use of the app after changes means you accept the updated Terms.</p>
 
-    <h2>12. Limitation of Liability</h2>
-    <p>To the fullest extent permitted by applicable law, we are not liable for indirect, incidental, special, consequential, exemplary, or punitive damages, or for loss of data, files, profits, business, goodwill, or access to third-party services arising from or related to your use of the app.</p>
-    <p>Nothing in these Terms limits liability that cannot be limited under applicable law.</p>
+      <h2>11. No Warranty</h2>
+      <p>The app is provided &quot;as is&quot; and &quot;as available&quot; without warranties of any kind, whether express, implied, or statutory, to the fullest extent permitted by applicable law.</p>
+      <p>We do not guarantee that the app will be uninterrupted, error-free, compatible with every device or file, or that it will preserve, repair, recover, or correctly edit every media file or metadata field.</p>
 
-    <h2>13. Termination</h2>
-    <p>You may stop using the app at any time. We may suspend, restrict, or discontinue access to the app or any feature if we believe use of the app violates these Terms, creates risk, violates the law, or harms the app, users, third-party services, or connected systems.</p>
+      <h2>12. Limitation of Liability</h2>
+      <p>To the fullest extent permitted by applicable law, we are not liable for indirect, incidental, special, consequential, exemplary, or punitive damages, or for loss of data, files, profits, business, goodwill, or access to third-party services arising from or related to your use of the app.</p>
+      <p>Nothing in these Terms limits liability that cannot be limited under applicable law.</p>
 
-    <h2>14. Contact</h2>
-    <p>If you have questions about these Terms, please contact <strong>alioxplayer@proton.me</strong> or open an issue on the project's official GitHub repository.</p>
+      <h2>13. Termination</h2>
+      <p>You may stop using the app at any time. We may suspend, restrict, or discontinue access to the app or any feature if we believe use of the app violates these Terms, creates risk, violates the law, or harms the app, users, third-party services, or connected systems.</p>
+
+      <h2>14. Contact</h2>
+      <p>If you have questions about these Terms, please contact <strong>alioxplayer@proton.me</strong> or open an issue on the project's official GitHub repository.</p>
+    </article>
+    <article lang="pt-BR">
+      <h1>Termos de uso do Aliox Player</h1>
+      <p class="updated">Atualizados em 16 de dezembro de 2026</p>
+
+      <p>Estes Termos de Uso regem o uso do <strong>Aliox Player</strong> (o aplicativo). Ao instalar, acessar ou usar o aplicativo, você concorda com estes termos. Se não concordar, não use o aplicativo.</p>
+
+      <h2>1. Sobre o Aliox Player</h2>
+      <p>O Aliox Player é um reprodutor de música para Android. Ele reproduz arquivos do seu dispositivo e, quando você conecta uma conta ou um servidor, pode acessar músicas no <strong>Microsoft OneDrive</strong>, em servidores WebDAV ou FTPS e em compartilhamentos SMB/Samba.</p>
+      <p>O aplicativo permite ouvir músicas, organizar a biblioteca, consultar e editar metadados, criar playlists, acompanhar letras, ouvir offline, ativar o Top 10 privado, criar backups manuais e usar saídas de áudio compatíveis. Os recursos opcionais ARTEMIS e Superstar usam músicas da sua biblioteca.</p>
+
+      <h2>2. Condições de uso e contas</h2>
+      <p>Você é responsável por usar o aplicativo de acordo com as leis aplicáveis no local onde se encontra e por ter o direito de acessar e reproduzir os arquivos que utiliza.</p>
+      <p>Alguns recursos exigem a conexão a uma conta ou a um servidor de terceiros, como Microsoft OneDrive, Nextcloud, ownCloud, outro serviço WebDAV, um servidor FTPS ou um compartilhamento SMB/Samba. Você é responsável pelas contas, credenciais, arquivos e serviços que conecta ao aplicativo.</p>
+
+      <h2>3. Licença de uso do aplicativo</h2>
+      <p>Nos termos deste documento, concedemos a você uma licença limitada, não exclusiva, intransferível e revogável para instalar e usar o aplicativo para fins pessoais e lícitos, incluindo reprodução de músicas, organização da biblioteca, Superstar e ARTEMIS.</p>
+      <p>Ao usar o aplicativo, você deve respeitar as seguintes restrições.</p>
+      <ul>
+        <li>Não copie, modifique, distribua, venda, alugue, arrende ou sublicencie o aplicativo, salvo quando permitido pela legislação aplicável ou pela licença do componente de terceiros em questão.</li>
+        <li>Não faça engenharia reversa, descompile nem tente extrair o código-fonte, salvo nas hipóteses permitidas pela legislação aplicável ou pela licença do componente de terceiros.</li>
+        <li>Não use o aplicativo para violar direitos autorais, de privacidade, de segurança ou outros direitos.</li>
+        <li>Não faça uso indevido de APIs de provedores de nuvem, tokens de autenticação, serviços de rede ou dispositivos conectados.</li>
+        <li>Não acesse arquivos, contas, servidores ou dispositivos sem autorização.</li>
+        <li>Não interfira no funcionamento do aplicativo, dos serviços conectados ou dos sistemas de outros usuários.</li>
+      </ul>
+      <p><strong>Componentes de terceiros.</strong> O aplicativo inclui bibliotecas de código aberto e outros componentes sujeitos às respectivas licenças. Estes termos preservam os direitos concedidos por essas licenças. Em caso de conflito, prevalece a licença do componente em questão.</p>
+      <p>Os textos das licenças, avisos de direitos autorais e créditos estão em <strong>Configurações &gt; Sobre &gt; Licenças de terceiros</strong>. Use <strong>Exportar fontes</strong> nessa tela para obter o código-fonte incluído para os componentes cujas licenças exigem sua distribuição. Esses materiais seguem as respectivas licenças. A exportação não concede licença sobre o código-fonte proprietário do Aliox Player.</p>
+
+      <h2>4. Seus arquivos e conteúdos</h2>
+      <p>Você mantém os direitos que já possui sobre os arquivos e conteúdos usados no aplicativo. Os direitos sobre as composições, gravações, letras, capas e demais conteúdos permanecem com seus respectivos titulares.</p>
+      <p>É sua responsabilidade garantir que dispõe dos direitos, permissões e licenças necessários para armazenar, editar, reproduzir, baixar, transmitir ou utilizar esses conteúdos de outras formas.</p>
+      <p>O Aliox Player não concede direitos sobre músicas, imagens, letras, metadados ou outros conteúdos de terceiros.</p>
+
+      <h3>4.1. ARTEMIS e Superstar</h3>
+      <p><strong>Sua biblioteca.</strong> Você escolhe os arquivos e as fontes que disponibiliza ao Aliox Player. O Superstar pode sortear músicas e álbuns, montar playlists e criar cartas colecionáveis com base nessa biblioteca. O ARTEMIS usa as faixas da biblioteca para criar fases de ritmo. Nas versões com partidas disponíveis, o aplicativo analisa a gravação escolhida no próprio dispositivo e gera uma sequência de notas sincronizada com a música.</p>
+      <p><strong>Sua responsabilidade.</strong> O Aliox Player não fornece um catálogo de músicas para esses recursos, não distribui suas gravações a outros jogadores e não verifica a procedência nem as licenças dos seus arquivos. Ter uma cópia de uma música, por si só, não autoriza todos os usos. Cabe a você garantir que pode usar legalmente as músicas e capas, inclusive para reprodução, download temporário, análise local do áudio e geração de fases. Isso também se aplica quando o aplicativo sorteia a faixa. Respeite os termos dos serviços que conectar. Seus direitos e as obrigações legais do Aliox Player permanecem preservados.</p>
+      <p><strong>Desbloqueio de fases.</strong> Desbloquear uma carta ou fase libera apenas um recurso do jogo. Para jogar, você continua precisando de acesso à faixa correspondente. O desbloqueio não transfere a propriedade da gravação, não concede licença sobre a música, não autoriza execução pública ou redistribuição e não altera a reprodução normal no player.</p>
+      <p><strong>Recompensas virtuais.</strong> O Superstar concede pontos (moedas) pelas reproduções que atendem às regras do recurso. Nas versões com partidas disponíveis, o ARTEMIS concede tickets e estrelas conforme a pontuação. Você pode usar esses saldos no aplicativo para escolher músicas, desbloquear fases e participar de sorteios. O aplicativo não vende esses itens nem sorteios por dinheiro real. Os saldos e as cartas não têm valor monetário e não podem ser vendidos, transferidos a outros jogadores ou trocados por dinheiro ou prêmios reais.</p>
+
+      <h2>5. Serviços de nuvem, rede e Microsoft OneDrive</h2>
+      <p>O uso de serviços de nuvem e rede é opcional. Ao conectar um provedor ou servidor, o aplicativo usa as permissões que você concede para autenticar o acesso, navegar pelos arquivos, ler metadados, transmitir músicas e baixar faixas para uso offline. Salvar alterações de tags ou capas em um servidor WebDAV, FTPS ou SMB/Samba envia o arquivo editado ao servidor e exige permissão para gravar e substituir o arquivo selecionado.</p>
+      <p>O login no OneDrive ocorre pela plataforma de identidade da Microsoft. A integração do aplicativo com o OneDrive é somente para leitura. Ela não envia edições de tags, modifica ou exclui arquivos do OneDrive. Ao usar o OneDrive, o Microsoft Graph e os serviços de conta Microsoft, você também se sujeita aos termos, à política de privacidade e às regras de conta da Microsoft.</p>
+      <p>O Aliox Player é um aplicativo independente. A Microsoft não patrocina, endossa ou opera o aplicativo e não é parte destes termos. Na máxima extensão permitida pela legislação aplicável, excluem-se, em nome da Microsoft, todas as garantias relativas à plataforma de identidade e às APIs da Microsoft. A Microsoft não assume responsabilidade pelo Aliox Player nem por reclamações decorrentes do uso da integração do aplicativo com a Microsoft. Permanecem válidos os direitos e as responsabilidades que a lei não permite excluir.</p>
+      <p>Ao usar WebDAV, Nextcloud, ownCloud, FTPS, SMB/Samba ou outros serviços compatíveis, você também se sujeita aos termos e políticas dos respectivos provedores ou operadores dos servidores.</p>
+      <p>Não respondemos por serviços de nuvem de terceiros, disponibilidade de contas, mudanças de políticas dos provedores, alterações de APIs, interrupções, perda de arquivos, erros de sincronização, restrições de acesso ou cobranças desses provedores.</p>
+
+      <h2>6. Downloads offline, dados locais, progresso dos jogos e backups</h2>
+      <p>O aplicativo pode manter no dispositivo dados da biblioteca, capas em cache, metadados, playlists, letras, dados técnicos de sincronização, tokens de autenticação, downloads offline, estatísticas do Top 10 privado e progresso dos jogos.</p>
+      <p>Os downloads offline destinam-se ao uso pessoal dentro do aplicativo. Respeite os direitos autorais, os termos dos provedores e as restrições aplicáveis aos arquivos que baixar ou reproduzir.</p>
+      <p>O Top 10 privado é opcional. Quando ativado, o aplicativo conta localmente as reproduções completas para mostrar as dez músicas e os dez álbuns mais ouvidos. O recurso não envia essas contagens a um servidor. Você pode incluí-las no backup manual.</p>
+      <p>O backup manual é opcional. Você escolhe onde salvar o arquivo e quais categorias incluir, como músicas curtidas, playlists, Top 10 privado e progresso dos jogos. O arquivo pode conter referências a faixas, metadados, nomes de playlists, curtidas e contagens de reprodução. Não inclui os arquivos de áudio, as senhas das contas de nuvem ou os tokens de autenticação.</p>
+      <p><strong>Como preservar o progresso.</strong> O Aliox Player não sincroniza automaticamente o progresso com uma conta Aliox. Para guardar a coleção completa, inclua os dois jogos no backup manual. O Superstar guarda as cartas, o saldo de moedas e as fases desbloqueadas com moedas. O ARTEMIS guarda os recordes, as favoritas, os demais desbloqueios e a calibração. Restaurar um jogo substitui o progresso atual daquele jogo no dispositivo.</p>
+      <p>Se você salvar o backup em uma pasta na nuvem, o provedor poderá armazenar ou sincronizar o arquivo conforme seus próprios termos e sua política de privacidade.</p>
+      <p>O aplicativo tenta identificar as faixas importadas pelo caminho anterior, nome do arquivo e metadados. A identificação não é garantida. Músicas ausentes podem ser ignoradas na importação.</p>
+      <p>Você pode desconectar um provedor, apagar downloads ou zerar as estatísticas do Top 10 privado separadamente. Limpar todos os dados do aplicativo ou desinstalá-lo pode apagar permanentemente playlists, configurações, downloads, estatísticas e progresso dos jogos mantidos no dispositivo. Exclua os backups exportados separadamente no local onde os salvou.</p>
+
+      <h2>7. Metadados, letras e edição</h2>
+      <p>O aplicativo permite consultar, editar ou criar metadados, capas, letras, playlists e informações da biblioteca. Você é responsável pelas alterações que fizer e por manter cópias de segurança dos arquivos importantes.</p>
+      <p>Ao salvar uma edição compatível de tags ou de capa, o aplicativo altera o arquivo local ou substitui o arquivo selecionado no servidor WebDAV, FTPS ou SMB/Samba conectado. Pode criar cópias temporárias de trabalho e arquivos de recuperação. Uma interrupção ou falha na limpeza pode deixar cópias que você precisará gerenciar onde estiverem armazenadas. Desconectar o provedor ou apagar os dados locais do aplicativo não desfaz edições já salvas nos arquivos originais.</p>
+      <p>A compatibilidade dos recursos de edição varia conforme o formato, o provedor, o dispositivo e a versão do Android. Faça backup de arquivos importantes antes de editá-los.</p>
+      <p>É possível gravar tags em arquivos compatíveis FLAC, WAV, AIFF e MP3 simples com ID3v2.3 ou ID3v2.4. O editor permite apenas leitura de MP4/M4A, Ogg, DSD e outras variantes sem suporte à gravação. A estrutura dos metadados pode impedir a edição até em formatos compatíveis.</p>
+
+      <h2>8. Rede, áudio, DLNA e recursos do dispositivo</h2>
+      <p>A transmissão pela nuvem, o uso de WebDAV, FTPS, SMB/Samba e DLNA/UPnP, a descoberta de dispositivos e a reprodução remota dependem da sua rede, dos dispositivos, dos provedores e da configuração local. O aplicativo exige SMB 2 ou SMB 3 e não aceita SMB 1.</p>
+      <p>A criptografia do SMB depende do protocolo negociado e da configuração do servidor. O DLNA/UPnP e outros sistemas de mídia em rede local também podem usar protocolos sem criptografia. Use esses recursos em redes e dispositivos de confiança ou, no caso de SMB remoto, por uma conexão segura adequada.</p>
+      <p>Ao escolher um dispositivo de reprodução DLNA/UPnP, o aplicativo pode transmitir a ele o áudio selecionado e os metadados disponíveis, como título, artista, álbum e capa, pela rede local. As credenciais da nuvem não são enviadas ao dispositivo.</p>
+      <p>Os formatos de áudio disponíveis dependem dos decodificadores do aplicativo, do dispositivo, da versão do Android e do equipamento de saída. Alguns formatos exigem um decodificador compatível no dispositivo. O suporte a áudio multicanal, alta resolução, DAC USB e áudio espacial pode variar conforme o dispositivo e a saída de áudio.</p>
+      <p>O indicador “Immersive Audio” descreve características da mídia de origem. Ele não confirma que a saída atual tem áudio espacial nem que um fornecedor de tecnologia de áudio certificou ou endossa o aplicativo.</p>
+
+      <h2>9. Privacidade</h2>
+      <p>A <a href="https://aliox.space/privacy#pt-br" rel="noopener noreferrer">Política de Privacidade</a> também rege o uso do aplicativo. Ela explica quais informações o aplicativo acessa, como as utiliza e como você pode apagar os dados locais gerados por ele.</p>
+
+      <h2>10. Atualizações e mudanças</h2>
+      <p>Podemos atualizar, modificar, adicionar ou remover recursos a qualquer momento. Recursos que dependem de serviços de terceiros podem deixar de funcionar se os provedores alterarem APIs, políticas, requisitos de autenticação ou disponibilidade.</p>
+      <p>Podemos revisar estes termos periodicamente. Quando isso ocorrer, atualizaremos a data no início do documento. Ao continuar a usar o aplicativo após as alterações, você aceita a versão atualizada.</p>
+
+      <h2>11. Garantias</h2>
+      <p>Na máxima extensão permitida pela legislação aplicável, o aplicativo é fornecido no estado em que se encontra e conforme disponível, sem garantias expressas, implícitas ou legais.</p>
+      <p>Não garantimos funcionamento ininterrupto, ausência de erros, compatibilidade com todos os dispositivos e arquivos ou a preservação, reparação, recuperação ou edição correta de todos os arquivos de mídia ou campos de metadados.</p>
+
+      <h2>12. Limitação de responsabilidade</h2>
+      <p>Na máxima extensão permitida pela legislação aplicável, não respondemos por danos indiretos, incidentais, especiais, consequenciais, exemplares ou punitivos, nem por perda de dados, arquivos, lucros, negócios, reputação comercial ou acesso a serviços de terceiros decorrentes do uso ou da impossibilidade de uso do aplicativo.</p>
+      <p>Estes termos preservam as responsabilidades que a legislação aplicável não permite limitar.</p>
+
+      <h2>13. Encerramento</h2>
+      <p>Você pode deixar de usar o aplicativo a qualquer momento. Podemos suspender, restringir ou encerrar o acesso ao aplicativo ou a um recurso se entendermos que o uso viola estes termos, cria riscos, infringe a lei ou prejudica o aplicativo, outros usuários, serviços de terceiros ou sistemas conectados.</p>
+
+      <h2>14. Contato</h2>
+      <p>Em caso de dúvida sobre estes termos, escreva para <strong>alioxplayer@proton.me</strong> ou abra uma solicitação no repositório oficial do projeto no GitHub.</p>
+    </article>
   </main>
 </body>
 </html>
